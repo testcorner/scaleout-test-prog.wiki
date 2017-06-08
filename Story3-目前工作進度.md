@@ -28,3 +28,16 @@ adb shell am instrument -w com.example.android.testing.notes.mock.test/android.s
 
 目前Server連接單支手機的結果：
 [[images/result5.png]]
+
+
+## 0608目前進度
+
+我們使用ftp方式來做上傳.apk檔案
+
+### example
+```
+$ curl 'http://127.0.0.1:5000/uploads?test_project_name=test1
+&apk_file=/Users/kuo/Documents/GitHub/google%20sample/android-testing-checkpoints/final/app/build/outputs/apk/app-mock-debug.apk
+&apk_test_file=/Users/kuo/Documents/GitHub/google%20sample/android-testing-checkpoints/final/app/build/outputs/apk/app-mock-debug-androidTest.apk'
+```
+[[images/result5.png]]
