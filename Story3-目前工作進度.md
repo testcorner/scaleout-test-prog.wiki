@@ -40,4 +40,4 @@ $ curl 'http://127.0.0.1:5000/uploads?test_project_name=test1
 &apk_file=/Users/kuo/Documents/GitHub/google%20sample/android-testing-checkpoints/final/app/build/outputs/apk/app-mock-debug.apk
 &apk_test_file=/Users/kuo/Documents/GitHub/google%20sample/android-testing-checkpoints/final/app/build/outputs/apk/app-mock-debug-androidTest.apk'
 ```
-[[images/result5.png]]
+[[images/result6.png]]
