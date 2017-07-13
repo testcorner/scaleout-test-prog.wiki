@@ -12,10 +12,10 @@ adb push /Users/kuo/AndroidStudioProjects/android-testing-checkpoints/final/app/
 
 範例指令：
 ```
-adb shell pm install -r "/data/local/tmp/com.example.android.testing.notes.mock.test"
+adb shell pm install -r "/data/local/tmp/com.example.android.testing.notes.mock"
 ```
 
-接下來就是進行測試 adb shell am instrument -w test_package/runner_class
+接下來就是進行測試 adb shell am instrument -w <test_package>/<runner_class>
 
 範例指令：
 ```
@@ -26,20 +26,20 @@ adb shell am instrument -w com.example.android.testing.notes.mock.test/android.s
 及
 目前code無法支援Server連接多隻裝置時進行測試 及 使用者將上傳自己的 test / apk 檔案
 
-目前Server連接單支手機的結果：
-[[images/result5.png]]
+## 0713 工作進度
 
+假設已經上傳 apk 到 testing project 的資料夾下面
 
-## 0608目前進度
+將可以下測試專案的指令
 
-我們使用ftp方式來做上傳.apk檔案
-
-### example
 ```
-$ curl 'http://127.0.0.1:5000/uploads?test_project_name=test1
-&apk_file=/Users/kuo/Documents/GitHub/google%20sample/android-testing-checkpoints/final/app/build/outputs/apk/app-mock-debug.apk
-&apk_test_file=/Users/kuo/Documents/GitHub/google%20sample/android-testing-checkpoints/final/app/build/outputs/apk/app-mock-debug-androidTest.apk'
+curl -d "test_project_name=<test_project_name>" -X POST http://127.0.0.1:5000/testing_project
 ```
-[[images/result6.png]]
 
-[[images/result7.png]]
+### 執行結果
+
+[[images/result8.png]]
+
+
+
+
