@@ -52,4 +52,6 @@ curl -d "test_project_name=<test_project_name>&&test_device_amount=<number>" -X 
 
 [[images/result9.png]]
 
+###結果存放位置
 
+[[images/result10.png]]
