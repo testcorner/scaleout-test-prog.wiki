@@ -40,6 +40,16 @@ curl -d "test_project_name=<test_project_name>" -X POST http://127.0.0.1:5000/te
 
 [[images/result8.png]]
 
+## 0727 工作進度
 
+增加多裝置測試，並可以設定幾隻裝置測試。
+
+```
+curl -d "test_project_name=<test_project_name>&&test_device_amount=<number>" -X POST http://127.0.0.1:5000/testing_project
+```
+
+### 執行結果
+
+[[images/result9.png]]
 
 
