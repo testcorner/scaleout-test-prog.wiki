@@ -79,7 +79,7 @@ curl -d "param1=value1&param2=value2" -X POST http://127.0.0.1:5000/<Folder>
 
 [[images/result14.png]]
 
-#### 在測試前的動作
+#### The action before the testing
 
 * 我們將所連結的裝置運用手動方式作更新，系統接收到指令時，會在系統中產生出一個 `devices.json` 檔案，並會影響到接下來判斷符合需要的測試裝置喔！！
 
