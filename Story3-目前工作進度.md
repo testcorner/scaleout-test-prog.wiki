@@ -26,7 +26,7 @@ adb shell am instrument -w com.example.android.testing.notes.mock.test/android.s
 及
 目前code無法支援Server連接多隻裝置時進行測試 及 使用者將上傳自己的 test / apk 檔案
 
-## 0713 工作進度
+## 0713 work progress
 
 假設已經上傳 apk 到 testing project 的資料夾下面
 
@@ -40,7 +40,7 @@ curl -d "test_project_name=<test_project_name>" -X POST http://127.0.0.1:5000/te
 
 [[images/result8.png]]
 
-## 0727 工作進度
+## 0727 work progress
 
 增加多裝置測試，並可以設定幾隻裝置測試。
 
