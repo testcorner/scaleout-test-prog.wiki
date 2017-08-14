@@ -121,7 +121,7 @@ EX :
 curl -d "test_project_name=story5&&test_device_amount=2" -X POST http://127.0.0.1:5000/testing_project
 ```
 
-#### 8/11 更新 上傳 JSON <project> <devices> 條件進行執行測試
+#### 8/11 Update uploads JSON <project> <devices> conditions for performing tests
 
 | Folder                  | POST type          | param                |
 | ----------------------- |:------------------:| --------------------:|
