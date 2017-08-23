@@ -73,7 +73,7 @@ kill <PID>
 curl -d "param1=value1&param2=value2" -X POST http://127.0.0.1:5000/<Folder>
 ```
 
-#### 在 Story2
+#### Story2
 
 程式設計是在根目錄下，所以是不需要給定 Folder 與 POST 的參數值
 
@@ -89,7 +89,7 @@ EX :
 curl http://127.0.0.1:5000/get_devices_info
 ```
 
-#### 在 Story3
+#### Story3
 
 在 Story3 開始我們加入 Folder 與 POST 參數值
 
@@ -169,3 +169,21 @@ example_upload_testing_project.json
         }
 }
 ```
+
+#### Story4
+
+| Folder             |
+| ------------------ |
+| get_devices_status |
+
+EX : 
+
+```
+curl http://127.0.0.1:5000/get_devices_status
+```
+
+[[images/result16.png]]
+
+[[images/result17.png]]
+
+[[images/result18.png]]
