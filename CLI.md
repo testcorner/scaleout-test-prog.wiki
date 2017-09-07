@@ -1,12 +1,16 @@
 # **事前準備**
-### installl pyCLI
-
-   ```
-   $ pip install pyCLI
-   ```
-
+### 安裝pyCli套件  
+  
+- 使用**pip**安裝  
+  
+      $ pip install pyCLI  
+  
+- 從gitHub上下載  
+  
+      $ git clone git://github.com/whilp/cli.git
+  
 ### Python 執行 Server  
-
+  
     $ python __init__.py
 
 # **用法**
@@ -68,11 +72,8 @@ EX :
     python CLI.py --project story3 --apk app-mock-debug.apk --test-apk app-mock-debug-androidTest.apk
 **如果不使用 `--apk`、 `--test-apk`參數的話將直接進行測試**  
   
-- **Server端已有apk和test_apk檔案時**  
-[[images/sxzKnq4.png]]
-  
-- **Server端未有apk和test_apk檔案時**  
-[[images/lFegtjr.png]]
+**備註:**  
+  如果Server端沒有已上傳的apk和test_apk檔案時，測試將不會執行 
   
 ### 加入條件
   
