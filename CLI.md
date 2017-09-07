@@ -1,4 +1,8 @@
 # **事前準備**
+### installl pyCLI
+
+   $ pip install pyCLI
+
 ### Python 執行 Server  
   
     $ python __init__.py
