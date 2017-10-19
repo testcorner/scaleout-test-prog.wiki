@@ -14,14 +14,14 @@
     $ python __init__.py
 
 # **用法**
-### python 執行 CLI.py 並使用參數  
+### python 執行 scaleout-ctl.py 並使用參數  
   
-    $ python CLI.py [options] [args]
+    $ python scaleout-ctl.py [options] [args]
   
 ### 選項  
   
-    $ python CLI.py -h  
-    usage: python CLI.py [options] [args]
+    $ python scaleout-ctl.py -h  
+    usage: python scaleout-ctl.py [options] [args]
 
     optional arguments:
       -h, --help                                show this help message and exit
@@ -29,6 +29,9 @@
       -p PROJECT, --project PROJECT             Test project name
       -a APK, --apk APK                         Application APK
       -t TEST_APK, --test-apk TEST_APK          Test application APK
+      --small               Small test project size
+      --medium              Medium test project size
+      --large               Large test project size
       -os OS [OS ...]                           Android release
       -api API [API ...]                        API Level
       -devicetype DEVICETYPE [DEVICETYPE ...]   Board Specifications
@@ -44,7 +47,7 @@
   
 EX :  
   
-    python CLI.py -h
+    python scaleout-ctl.py -h
   
 ### 設定IP位址
   
@@ -54,7 +57,7 @@ EX :
   
 EX :
    
-    python CLI.py --address 192.168.1.1:5000
+    python scaleout-ctl.py --address 192.168.1.1:5000
 **備註:**  
 格式為 **IP Address:Port**  
 IP預設為 127.0.0.1:5000
@@ -69,7 +72,7 @@ IP預設為 127.0.0.1:5000
   
 EX :  
   
-    python CLI.py --project story3 --apk app-mock-debug.apk --test-apk app-mock-debug-androidTest.apk
+    python scaleout-ctl.py --project story3 --apk app-mock-debug.apk --test-apk app-mock-debug-androidTest.apk
 **如果不使用 `--apk`、 `--test-apk`參數的話將直接進行測試**  
   
 **備註:**  
@@ -87,7 +90,7 @@ EX :
 
 EX :  
   
-    python CLI.py -project newstory -os 6.0 7.0 -display 640 -devicetype Smartphone -apk app-mock-debug.apk -test-apk app-mock-debug-androidTest.apk  
+    python scaleout-ctl.py -project newstory -os 6.0 7.0 -display 640 -devicetype Smartphone -apk app-mock-debug.apk -test-apk app-mock-debug-androidTest.apk  
   
 **備註:**  
 **1. 允許多個參數 (如: -os 4.0 5.0 6.0 7.0 -api 24 25)**  
@@ -101,4 +104,4 @@ EX :
   
 EX :  
   
-    python CLI.py --status
+    python scaleout-ctl.py --status
