@@ -29,9 +29,9 @@
       -p PROJECT, --project PROJECT             Test project name
       -a APK, --apk APK                         Application APK
       -t TEST_APK, --test-apk TEST_APK          Test application APK
-      --small               Small test project size
-      --medium              Medium test project size
-      --large               Large test project size
+      --small                                   Small test project size
+      --medium                                  Medium test project size
+      --large                                   Large test project size
       -os OS [OS ...]                           Android release
       -api API [API ...]                        API Level
       -devicetype DEVICETYPE [DEVICETYPE ...]   Board Specifications
@@ -73,6 +73,19 @@ IP預設為 127.0.0.1:5000
 EX :  
   
     python scaleout-ctl.py --project story3 --apk app-mock-debug.apk --test-apk app-mock-debug-androidTest.apk
+
+### 測試專案方法
+
+|    options    |
+| :-----------  |
+| --small       |
+| --medium      |
+| --large       |
+
+EX :  
+  
+    python scaleout-ctl.py --project story3 --small/--medium/--large
+
 **如果不使用 `--apk`、 `--test-apk`參數的話將直接進行測試**  
   
 **備註:**  
