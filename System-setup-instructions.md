@@ -13,6 +13,10 @@
    ```
    sudo pip install Flask
    ```
+* 安裝 uwsgi 套件
+   ```
+   sudo pip install uwsgi
+   ```
 * 安裝 Android Sdk (並設定ANDROID_HOME環境變數)
 
 ## 如何執行專案
@@ -26,10 +30,10 @@ git checkout story3
 git pull origin story3
 ```
 
-### python 執行 __init__.py
+### uwsgi 執行 __init__.py
 
 ```
-python __init__.py
+uwsgi -p 4 --socket 0.0.0.0:5000 --protocol=http -w __init__:app
 ```
 
 ### Server 連接 ip 位置 
