@@ -36,17 +36,6 @@ git pull origin story3
 uwsgi -p 4 --socket 0.0.0.0:5000 --protocol=http -w __init__:app
 ```
 
-### Server 連接 ip 位置 
-
-[[images/result11.png]]
-
-### Server 連接 ip 位置修改
-
-在 __init__.py 文件中有一個 host='127.0.0.1' 這邊直接修改就可以執行了
-
-
-[[images/result12.png]]
-
 ### 問題排除 
 
 如果執行 __init__.py 出現以下問題
