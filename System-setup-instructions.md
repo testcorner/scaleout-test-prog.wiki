@@ -33,7 +33,7 @@ git pull origin story3
 ### uwsgi 執行 __init__.py
 
 ```
-uwsgi -p 4 --socket 0.0.0.0:5000 --protocol=http -w __init__:app
+uwsgi -p 4 --socket 0.0.0.0:5000 --protocol=http -w __init__:app --logto2 scaleout-test-prog.log
 ```
 
 ### 問題排除 
