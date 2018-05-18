@@ -87,12 +87,12 @@ def application(env, start_response):
 
 * 簡單使用示例：
   ```
-  uwsgi -p [option] --socket [option 2] --protocol=http .. -w [wsgi file with app. callable]
+  uwsgi --processesp [option 1] --threads [option 2] --socket [option 3] --protocol=http .. -w [wsgi file with app. callable]
   ```
 
 * 要簡單地運行uWSGI從wsgi.py開始提供應用程序，請運行以下命令：
   ```
-  uwsgi -p 4 --socket 0.0.0.0:5000 --protocol=http -w __init__:app
+  uwsgi --processes 4 --threads 4 --socket :5000 --protocol=http -w __init__:app
   ```
 
 ##執行結果
